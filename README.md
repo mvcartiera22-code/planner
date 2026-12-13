@@ -1,8 +1,8 @@
 # Digital Teacher Planner
 
-Maria Cartiera's lesson planner for St. Paul's School (Spanish, Grades 1-8).
+A lesson planner for Spanish, Grades 1-8.
 
-Two single-file apps, published with GitHub Pages and opened on Maria's tablet
+Two single-file apps, published with GitHub Pages and opened on a tablet
 like apps (Chrome > Add to Home screen):
 
 - `index.html` — the lesson planner
