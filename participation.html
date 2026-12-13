@@ -253,6 +253,23 @@ td.notes{padding:5px 8px 5px 5px;text-align:left}
 .moreBtn{display:none}
 .embedded .brand{display:none}
 
+/* ---------- inside the planner: the slim two-row header (same as the tablet layout) ---------- */
+.embedded .topbar .row1{gap:8px;padding:7px 10px 6px;flex-wrap:nowrap;position:relative}
+.embedded .grades{gap:3px;padding:3px}
+.embedded .grades button{padding:6px 12px;min-height:36px;font-size:14px}
+.embedded .grades button small{display:none}
+.embedded .topbar .btn{height:36px;padding:0 12px;font-size:13px}
+.embedded .moreBtn{display:inline-flex}
+.embedded .tools{display:none;position:absolute;right:10px;top:100%;z-index:60;flex-direction:column;align-items:stretch;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;gap:6px;
+  box-shadow:0 10px 30px rgba(16,24,40,.18);min-width:190px}
+.embedded .tools.open{display:flex}
+.embedded .tools .btn{justify-content:flex-start;height:40px}
+.embedded .metabar{gap:8px;padding:0 10px 7px;align-items:center}
+.embedded .field{flex-direction:row;align-items:center;gap:6px}
+.embedded .field input,.embedded .field select{height:34px;padding:0 10px;font-size:13px}
+.embedded .weekspan,.embedded .saved{padding-bottom:0}
+
 /* ---------- compact header: narrow windows (split screen) and short ones ----------
    The full header wraps into six rows below ~1000px and leaves room for two
    students. Here it collapses to two short rows: grade tabs + week arrows + More,
